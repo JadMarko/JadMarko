@@ -4,7 +4,7 @@ Senior UI/UX Designer and Product Designer in Austin, TX, with 10+ years designi
 
 **What I work on**
 
-- Design systems: a 60-component, token-based Figma system connected to Claude Design that cut new-feature design time by 70%
+- Design systems: I build and manage scalable, token-based systems in Figma and connect them to Claude through the Figma MCP, which cut new-feature design time by 70%
 - Product design: the MyAdFinder.com web and mobile redesign for a platform serving 150K users
 - Mobile: hybrid apps used by 16,000+ veterinary professionals across 1,000+ hospitals (Photon)
 - SaaS: ATSFixer.com, designed end to end as product designer, with design iteration time down 60%
